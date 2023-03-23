@@ -1,3 +1,4 @@
+𝐓𝐡𝐮𝐨̂́𝐜 𝐦𝐞̂ 𝐆𝐇𝐁 𝐜𝐚𝐨 𝐜𝐚̂́𝐩, 𝐡𝐢𝐞̣̂𝐮 𝐪𝐮𝐚̉, 𝐠𝐢𝐚́ 𝐭𝐨̂́𝐭 𝐧𝐡𝐚̂́𝐭 𝐡𝐢𝐞̣̂𝐧 𝐧𝐚𝐲  
 ⭐ Thuốc mê GHB (Gamma Hydroxybutyrate) hay thuốc mê Hydroxybutyric là một loại thuốc mê dạng lỏng rất được ưa chuộng. Sản phẩm được sử dụng phổ biến trong gây mê phẫu thuật, cũng như chỉ định dùng cho một số bệnh lý về thần kinh và tâm lý.
 ⭐ Thuốc được sản xuất tại Mỹ và được kiểm nghiệm, cấp phép lưu hành, nên đảm bảo an toàn với sức khỏe. Sản phẩm có hiệu quả gây mê tốt, tác động êm dịu đến hệ thần kinh. Bên cạnh đó, thuốc mê còn được điều chế dưới dạng dung dịch lỏng không mùi vị, dùng qua đường uống và không mang đến cảm giác khó chịu khi dùng.
  
